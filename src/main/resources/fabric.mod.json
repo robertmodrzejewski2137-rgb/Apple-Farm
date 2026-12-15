@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "apple-farm-addon",
+  "version": "${version}",
+  "name": "Apple Farm Addon",
+  "description": "Automatyczna farma jablek: sadzenie, bone meal, niszczenie lisci i pni z ludzkim zachowaniem.",
+  "authors": ["you"],
+  "environment": "client",
+  "entrypoints": {
+    "meteor": ["com.applefarm.AppleFarmAddon"]
+  },
+  "custom": {
+    "meteor-client:color": "225,25,25"
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": ["${mc_version}"],
+    "meteor-client": "*"
+  }
+}
